@@ -83,3 +83,5 @@ time_utc,symbol,action,qty,price,reason,dry_run
 2026-12-03T16:30:30.683254+00:00,BE,buy,0.62,230.82,"Three of four buy rules met: price above 50-day, 1-month change positive, within 30% of 50-day, but price is below 200-day average.",False
 2026-12-03T16:30:30.683254+00:00,NET,buy,0.37,382.38,"All four buy rules met: price above 50-day, above 200-day, 1-month change positive, and within 30% of 50-day average.",False
 2026-12-04T21:58:14.057288+00:00,S,buy,4.47,31.89,"All four buy rules met: price above 50-day (31.89>24.07) and 200-day (31.89>18.84), 1-month change positive (+35.8%), and price not more than 30% above 50-day average.",False
+2026-12-12T07:02:39.307564+00:00,CHWY,buy,5.24,26.72,"All four buy rules met: price above 50-day and 200-day averages, 1-month change positive, and not more than 30% above 50-day average.",False
+2026-12-12T07:02:39.307564+00:00,RBLX,buy,1.95,71.58,"All four buy rules met: price above both moving averages, 1-month change strongly positive, and within 30% of 50-day average.",False
