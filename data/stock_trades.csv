@@ -85,3 +85,4 @@ time_utc,symbol,action,qty,price,reason,dry_run
 2026-12-04T21:58:14.057288+00:00,S,buy,4.47,31.89,"All four buy rules met: price above 50-day (31.89>24.07) and 200-day (31.89>18.84), 1-month change positive (+35.8%), and price not more than 30% above 50-day average.",False
 2026-12-12T07:02:39.307564+00:00,CHWY,buy,5.24,26.72,"All four buy rules met: price above 50-day and 200-day averages, 1-month change positive, and not more than 30% above 50-day average.",False
 2026-12-12T07:02:39.307564+00:00,RBLX,buy,1.95,71.58,"All four buy rules met: price above both moving averages, 1-month change strongly positive, and within 30% of 50-day average.",False
+2026-12-15T11:23:07.528569+00:00,VWRP.L,buy,12.41,136.72,Core index fund: topping up to its target share of the account (never sold on dips).,False
